@@ -9,6 +9,7 @@ Visiting the ip address on the browser leads to a page with the following inform
 
 
 By inspecting the page source we can notice that there’s a username that has been left in as a comment: Setting down R1ckRul3s into my notepad for future reference.
+
 ![image](https://github.com/user-attachments/assets/6dfdd59c-6d98-4cdd-a20c-3e94835071f5)
 
 
