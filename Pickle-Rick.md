@@ -8,11 +8,11 @@ I added the Target IP Address “10.10.16.235” into /etc/hosts as picklerick_t
 ![image](https://github.com/user-attachments/assets/e6b5c048-e413-4362-b77b-f3f1907f5bc6)
 
 You want to start by opening your Terminal and running nmap against the server. I used the command in the following style to get as much of relevant information I possibly could: `nmap -sV -A picklerick_thm`
+
 ![image](https://github.com/user-attachments/assets/a0800c9e-e90a-49cc-afaa-f9d49bbe63e4)
 
-Based on the information I was able to notice that there's  two relevant ports open. SSH and http port. Let's start by exploring the HTTP port through the webpage.
+Based on the information I was able to notice that there's  two relevant ports open. SSH and http port. Let's start by exploring the HTTP port through the webpage. Visiting the Target IP Address on the browser leads to a page with the following information
 
-Visiting the Target IP Address on the browser leads to a page with the following information
 ![image](https://github.com/user-attachments/assets/a6898bd9-216e-4dd4-88a9-726fe88b4417)
 
 By inspecting the page source we can notice that there’s a username that has been left in as a comment: Setting down R1ckRul3s into my notepad for future reference.
@@ -20,18 +20,20 @@ By inspecting the page source we can notice that there’s a username that has b
 ![image](https://github.com/user-attachments/assets/6dfdd59c-6d98-4cdd-a20c-3e94835071f5)
 
 Using gobuster to search for directories I found new accessible addresses, such as the /assets page & robots.txt I used the big.txt from dirb to find these pages. Command was `gobuster dir -w /usr/share/wordlists/dirb/big.txt -u http://picklerick_thm`
+
 ![image](https://github.com/user-attachments/assets/ef22b970-2978-4357-a986-b518ecb9a876)
 
-
-
 Navigating to http://picklerick_thm/robots.txt enabled me to find this weird word. `Wubbalubbadubdub` Might end up being relevant so added it to my notes.
+
 ![image](https://github.com/user-attachments/assets/d0bd2696-e9c0-4232-b94e-6c5eb6cf0652)
 
 
 Assets index itself enabled me to find some different images, and made me think that there’s a possibility for further enumeration through gobuster. I decided to give it another go via using different directory text files.
+
 ![image](https://github.com/user-attachments/assets/ebde2fdd-4296-42ac-a5ec-2e57ed2f0d63)
 
 `gobuster dir -w /usr/share/wordlists/seclists/Discovery/Web-Content/PHP.fuzz.txt -u http://picklerick_thm/` provided me with /login.php address.
+
 ![image](https://github.com/user-attachments/assets/6af1a939-5867-4254-862d-9c5d3df54a1e)
 
 
