@@ -16,9 +16,10 @@ Visiting the Target IP Address on the browser leads to a page with the following
 ![image](https://github.com/user-attachments/assets/a6898bd9-216e-4dd4-88a9-726fe88b4417)
 
 By inspecting the page source we can notice that there’s a username that has been left in as a comment: Setting down R1ckRul3s into my notepad for future reference.
+
 ![image](https://github.com/user-attachments/assets/6dfdd59c-6d98-4cdd-a20c-3e94835071f5)
 
-Using gobuster to search for directories I found new accessible addresses, such as the /assets page & robots.txt I used the big.txt from dirb to find these pages.
+Using gobuster to search for directories I found new accessible addresses, such as the /assets page & robots.txt I used the big.txt from dirb to find these pages. Command was `gobuster dir -w /usr/share/wordlists/dirb/big.txt -u http://picklerick_thm`
 ![image](https://github.com/user-attachments/assets/ef22b970-2978-4357-a986-b518ecb9a876)
 
 
