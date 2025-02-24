@@ -77,6 +77,8 @@ By using less to read it I was able to get the third ingredient.
 
 ![image](https://github.com/user-attachments/assets/314b1347-58d9-47f9-b900-87353741fa2e)
 
+Congratulations! You now have all the ingredients, therefore you can fill the information and be done with it!
+
 **Additional Resources:**
 1. [revshells.com](https://www.revshells.com/) for easily generating reverse shell payloads.
 2. [GTFOBins](https://gtfobins.github.io/) for privilege escalation techniques on various binaries.
