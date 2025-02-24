@@ -1,13 +1,20 @@
-Pickle Rick
 “This Rick and Morty-themed challenge requires you to exploit a web server and find three ingredients to help Rick make his potion and transform himself back into a human from a pickle.”
 
 I added the ip address of the room “10.10.58.218” into /etc/hosts as picklerick_thm
+![image](https://github.com/user-attachments/assets/aff8c411-e0c6-404a-ab96-8b53421c28d5)
+
 
 Visiting the ip address on the browser leads to a page with the following information
+![image](https://github.com/user-attachments/assets/a6898bd9-216e-4dd4-88a9-726fe88b4417)
+
 
 By inspecting the page source we can notice that there’s a username that has been left in as a comment: Setting down R1ckRul3s into my notepad for future reference.
+![image](https://github.com/user-attachments/assets/6dfdd59c-6d98-4cdd-a20c-3e94835071f5)
+
 
 Using gobuster to search for directories I found new accessible addresses, such as the /assets page & robots.txt I used the big.txt from dirb to find these pages.
+![image](https://github.com/user-attachments/assets/ef22b970-2978-4357-a986-b518ecb9a876)
+
 
 
 Navigating to http://picklerick_thm/robots.txt enabled me to find this weird sentence: Wubbalubbadubdub Might end up being relevant so added it to my notes.
