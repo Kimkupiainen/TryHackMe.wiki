@@ -1,21 +1,20 @@
 
 ![image](https://github.com/user-attachments/assets/7815cd52-9508-4c01-ba31-2841e786d362)
-A Rick and Morty CTF. Help turn Rick into a human!
 
 “Quick 30 minute adventure they said. Well better go fast.”
 
-I added the Target IP Address “`10.10.16.235`” into /etc/hosts as `picklerick_thm`
+I added the Target IP Address “`10.10.16.235`” into /etc/hosts as `picklerick_thm` by using the command: `nano /etc/hosts` in the terminal
 ![image](https://github.com/user-attachments/assets/e6b5c048-e413-4362-b77b-f3f1907f5bc6)
 
-You want to start by opening your Terminal and running nmap against the server. I used the command in the following style: `nmap -sV -A picklerick_thm`
+After this I ran nmap against the Target IP by using the command: `nmap -sV -A picklerick_thm`
 
 ![image](https://github.com/user-attachments/assets/a0800c9e-e90a-49cc-afaa-f9d49bbe63e4)
 
-Based on the information I noticed that the SSH and HTTP ports are open. Let's explore the HTTP port through the webpage. Visiting the Target IP Address on the browser leads to a page with the following information
+I noticed that the SSH and HTTP ports are open. Visiting the Target IP Address on the browser lead to a page with the following information
 
 ![image](https://github.com/user-attachments/assets/a6898bd9-216e-4dd4-88a9-726fe88b4417)
 
-By inspecting the page source we can notice that there’s a username that has been left in as a comment: Setting down `R1ckRul3s` into my notepad for future reference.
+By inspecting the page source I noticed there’s a username that has been left in as a comment. I added `R1ckRul3s` into my notepad for future reference.
 
 ![image](https://github.com/user-attachments/assets/6dfdd59c-6d98-4cdd-a20c-3e94835071f5)
 
@@ -27,8 +26,7 @@ Navigating to http://picklerick_thm/robots.txt enabled me to find this weird wor
 
 ![image](https://github.com/user-attachments/assets/d0bd2696-e9c0-4232-b94e-6c5eb6cf0652)
 
-
-Assets index itself enabled me to find some different images, and made me think that there’s a possibility for further enumeration through gobuster. I decided to give it another go via using different directory text files.
+/Assets index enabled me to find some different images. It made me evaluate that there’s a possibility for further enumeration through gobuster. I decided to give it another go via using different directory text files.
 
 ![image](https://github.com/user-attachments/assets/ebde2fdd-4296-42ac-a5ec-2e57ed2f0d63)
 
