@@ -24,28 +24,33 @@ Using gobuster to search for directories I found new accessible addresses, such 
 
 
 
-Navigating to http://picklerick_thm/robots.txt enabled me to find this weird sentence: Wubbalubbadubdub Might end up being relevant so added it to my notes.
+Navigating to http://picklerick_thm/robots.txt enabled me to find this weird word. `Wubbalubbadubdub` Might end up being relevant so added it to my notes.
+![image](https://github.com/user-attachments/assets/d0bd2696-e9c0-4232-b94e-6c5eb6cf0652)
+
 
 Assets index itself enabled me to find some different images, and made me think that there’s a possibility for further enumeration through gobuster. I decided to give it another go via using different directory text files.
+![image](https://github.com/user-attachments/assets/ebde2fdd-4296-42ac-a5ec-2e57ed2f0d63)
 
 `gobuster dir -w /usr/share/wordlists/seclists/Discovery/Web-Content/PHP.fuzz.txt -u http://picklerick_thm/` provided me with /login.php address.
+![image](https://github.com/user-attachments/assets/6af1a939-5867-4254-862d-9c5d3df54a1e)
+
 
 
 I put the /login.php after the ip address of the server and got a login page as an end result.
-Remembering that we found the username R1ckRul3s, I set it as a username. For password I inserted the “Wubbalubbadubdub” we found from robots.txt
-![image](https://github.com/user-attachments/assets/6ea776a0-1bc4-44b2-992c-06428073b475)
+Remembering that we found the username `R1ckRul3s`, I set it as the username. For password I inserted the `Wubbalubbadubdub` we found from robots.txt
+![image](https://github.com/user-attachments/assets/9478060b-8b0b-4934-946a-8b28a2a7b4e2)
 
-
-I got in and am now looking at a command panel
+I got in and was looking at a command panel
 ![image](https://github.com/user-attachments/assets/f6552c95-64b3-4eb4-b12e-376c05ad3d16)
 
-Writing ls -la gives few results. We're clearly looking at an Apache servers directory system. Let’s see what the Sup3rS3cretPickl3Ingred.txt is. 
+Writing ls -la gave a few results. this is clearly the Apache servers directory system. Let’s see what the Sup3rS3cretPickl3Ingred.txt is. 
 ![image](https://github.com/user-attachments/assets/7b3b8dfe-a321-4532-8867-58edad348139)
 
-Initially I tried to use `cat Sup3rS3cretPickl3Ingred.txt`, which is traditional for reading text files in any linux based systems, however using `cat` is not allowed.
-Instead by using less to read the text file, as an end result I received the first ingredient
+Initially I tried to use `cat Sup3rS3cretPickl3Ingred.txt`, which is traditional for reading text files in any linux based systems, however using `cat` is not allowed. Instead by using `less` to read the text file, as an end result I received the first ingredient
+![image](https://github.com/user-attachments/assets/9be763eb-37c9-4c70-b022-e7b4e3592e62)
 
-Executing “whoami” the portal told me I’m www-data. This meant the execution permissions would have been limited. As we’re clearly browsing the browser structure through a php script, there had to be a way to pull a reverse shell from the webserver to the attacker pc, and then become root by running commands I could not run through the script. Time to do some googling.
+
+Executing `whoami` the portal told me I’m www-data. This meant the execution permissions would have been limited. As we’re clearly browsing the browser structure through a php script, there had to be a way to pull a reverse shell from the webserver to the attacker pc, and then become root by running commands I could not run through the script. Time to do some googling.
 
 There’s a page called https://www.revshells.com/ which I suggest for you to bookmark in your browser for future reference. I chose the PHP proc_open as my thing to paste into the portals execution.
 
