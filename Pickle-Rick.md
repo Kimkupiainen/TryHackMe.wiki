@@ -27,10 +27,12 @@ Assets index itself enabled me to find some different images, and made me think 
 
 I put the /login.php after the ip address of the server and got a login page as an end result.
 Remembering that we found the username R1ckRul3s, I set it as a username. For password I inserted the “Wubbalubbadubdub” we found from robots.txt
+![image](https://github.com/user-attachments/assets/6ea776a0-1bc4-44b2-992c-06428073b475)
 
-We got in and now looking at a command panel
 
-Writing ls -la gives us with few results. Let’s see what is the Sup3rS3cretPickl3Ingred.txt next. Initially I tried to use cat, which is traditional for reading text files in any linux based systems, however…
+I got in and am now looking at a command panel
+
+Writing ls -la gives few results. We're clearly looking at an Apache servers directory system. Let’s see what is the Sup3rS3cretPickl3Ingred.txt Initially I tried to use cat, which is traditional for reading text files in any linux based systems, however…
 
 Using cat is not supported.
 Instead by using less to read the text file, as an end result I received the first ingredient
