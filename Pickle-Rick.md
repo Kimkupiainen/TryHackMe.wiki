@@ -31,10 +31,12 @@ Remembering that we found the username R1ckRul3s, I set it as a username. For pa
 
 
 I got in and am now looking at a command panel
+![image](https://github.com/user-attachments/assets/f6552c95-64b3-4eb4-b12e-376c05ad3d16)
 
-Writing ls -la gives few results. We're clearly looking at an Apache servers directory system. Let’s see what is the Sup3rS3cretPickl3Ingred.txt Initially I tried to use cat, which is traditional for reading text files in any linux based systems, however…
+Writing ls -la gives few results. We're clearly looking at an Apache servers directory system. Let’s see what the Sup3rS3cretPickl3Ingred.txt is. 
+![image](https://github.com/user-attachments/assets/7b3b8dfe-a321-4532-8867-58edad348139)
 
-Using cat is not supported.
+Initially I tried to use `cat Sup3rS3cretPickl3Ingred.txt`, which is traditional for reading text files in any linux based systems, however using `cat` is not allowed.
 Instead by using less to read the text file, as an end result I received the first ingredient
 
 Executing “whoami” the portal told me I’m www-data. This meant the execution permissions would have been limited. As we’re clearly browsing the browser structure through a php script, there had to be a way to pull a reverse shell from the webserver to the attacker pc, and then become root by running commands I could not run through the script. Time to do some googling.
