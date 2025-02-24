@@ -1,1 +1,1 @@
-Welcome to the TryHackMe wiki!
+# Welcome to the TryHackMe wiki!
