@@ -54,5 +54,7 @@ Initially I tried to use `cat Sup3rS3cretPickl3Ingred.txt`, which is traditional
 Executing `whoami` the portal told me I’m www-data. This meant the execution permissions would have been limited. As we’re clearly browsing the browser structure through a php script, there had to be a way to pull a reverse shell from the webserver to the attacker pc, and then become root by running commands I could not run through the script. Time to do some googling.
 
 There’s a page called https://www.revshells.com/ which I suggest for you to bookmark in your browser for future reference. I chose the PHP proc_open as my thing to paste into the portals execution. Before executing the command in portal I made sure to use netcat as a listener on the port where I want to pull the reverse shell. In this case: `4444` by using the command: `nc -nvlp 4444`
+
 ![image](https://github.com/user-attachments/assets/ff004ef1-0d1e-4da0-ae5d-ee4f88a79b6f)
+
 ![image](https://github.com/user-attachments/assets/127781eb-c3de-4bdb-abae-fbceba7e69a1)
