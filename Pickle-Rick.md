@@ -20,7 +20,7 @@ By inspecting the page source I noticed there’s a username that has been left 
 
 Using gobuster to search for directories I found new accessible addresses, such as the /assets page & robots.txt I used the big.txt from dirb to find these pages. Command was `gobuster dir -w /usr/share/wordlists/dirb/big.txt -u http://picklerick_thm`
 
-![image](https://github.com/user-attachments/assets/ef22b970-2978-4357-a986-b518ecb9a876)
+![image](https://github.com/user-attachments/assets/ecc10133-b44a-4a40-abb3-210299c7b8c6)
 
 Navigating to http://picklerick_thm/robots.txt enabled me to find this weird word. `Wubbalubbadubdub` Might end up being relevant so added it to my notes.
 
@@ -68,16 +68,16 @@ Now i was able to see the files on the terminal. But it seemed it was not possib
 ![image](https://github.com/user-attachments/assets/6e14d5bc-ad77-4854-bd44-4645d36f2ac3)
 
 
-Now with our shell we're able to browse the directories. by using `cd ..` I navigated to the bottom layer. By navigating to `/home/rick/` I found the "second ingredients" -file. In order to less it you need to write the command in this form: `less second\ ingredients`. 
+Now with our shell we're able to browse the directories. by using `cd ..` I navigated to the bottom layer. By navigating to `/home/rick/` I found the "second ingredients" -file. In order to `less` it you need to write the command in this form: `less second\ ingredients`. 
 
 ![image](https://github.com/user-attachments/assets/c8d99872-a1bc-4787-a030-0d38e74556dc)
 
 Once I had saved the second ingredient I navigate into the `root` folder and found the `3rd.txt`
-By using less to read it I was able to get the third ingredient.
+By using `less 3rd.txt` to read it I was able to get the third ingredient.
 
 ![image](https://github.com/user-attachments/assets/314b1347-58d9-47f9-b900-87353741fa2e)
 
-Congratulations! You now have all the ingredients, therefore you can fill the information and be done with it!
+Now I had all the ingredients and could turn Rick back into human form! Wubbalubbadubdub!
 
 **Additional Resources:**
 1. [revshells.com](https://www.revshells.com/) for easily generating reverse shell payloads.
